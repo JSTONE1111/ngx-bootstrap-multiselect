@@ -25,9 +25,9 @@
   },
   "homepage": "https://github.com/softsimon/ngx-bootstrap-multiselect.git",
   "devDependencies": {
-    "@angular-devkit/build-angular": "^15.0.0",
+    "@angular-devkit/build-angular": "^21.0.3",
     "@angular/animations": "^15.0.0",
-    "@angular/cli": "^15.0.0",
+    "@angular/cli": "^21.0.3",
     "@angular/common": "^15.0.0",
     "@angular/compiler": "^15.0.0",
     "@angular/compiler-cli": "^15.0.0",
